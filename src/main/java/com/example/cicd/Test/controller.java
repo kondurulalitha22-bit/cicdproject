@@ -10,6 +10,6 @@ public class controller {
 
     @GetMapping("/all")
     public String getuser(){
-        return "This is for testing";
+        return "This is for running";
     }
 }
